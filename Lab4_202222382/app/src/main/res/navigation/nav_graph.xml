@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/locationFragment">
+
+    <fragment
+        android:id="@+id/locationFragment"
+        android:name="com.example.lab4_20222238.fragments.LocationFragment"
+        android:label="Locations"
+        tools:layout="@layout/fragment_location">
+        <action
+            android:id="@+id/action_locationFragment_to_forecasterFragment"
+            app:destination="@id/forecasterFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/forecasterFragment"
+        android:name="com.example.lab4_20222238.fragments.ForecasterFragment"
+        android:label="Forecaster"
+        tools:layout="@layout/fragment_forecaster" />
+
+    <fragment
+        android:id="@+id/dateFragment"
+        android:name="com.example.lab4_20222238.fragments.DateFragment"
+        android:label="Date"
+        tools:layout="@layout/fragment_date" />
+
+</navigation>
